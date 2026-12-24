@@ -2,7 +2,12 @@
 
 **Senior Data Engineer** with 10+ years of experience building data platforms that teams can rely on.
 
-I work on cloud data pipelines with Databricks, Spark and Airflow. What I care about most is reliability: monitoring, auditing, finding the real root cause, and fixing it for good.
+I design and build cloud data platforms, from ingestion and modeling to orchestration and observability. Some of what I've built:
+
+- A re-architected enterprise data platform on AWS and Snowflake, serving 12+ downstream consumers
+- PySpark pipelines processing 50M+ rows a day
+- Event-driven ingestion that cut data latency from hours to minutes
+- A data monitoring framework on Databricks, running in production across two regions
 
 ## What I work with
 
